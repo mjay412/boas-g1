@@ -1,0 +1,380 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+}
+
+.logo{
+  position: fixed;
+  top: 30px;
+  left: 50px;
+  width: 100px;
+  height: auto;
+  z-index: 1000;     
+}
+
+.gradient-bg {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(135deg, #ffffff 0%, #f3bebe 100%);
+}
+
+.h1, .main-title {
+color: #970202;
+}
+
+.center-card {
+  background: rgb(238, 238, 238);
+  padding: 40px;
+  border-radius: 100px;
+  height: auto;
+  width: auto;
+  max-width: 1000px;  
+  
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(10, 0, 0, 0.918);
+}
+
+
+.main-title {
+margin-bottom: 5px;
+}
+
+.h4, .body{
+font-weight: normal;
+}
+
+.subtitle {
+margin-bottom: 20px;
+color: #110101;
+}
+
+.lang-option {
+background: #f3f4f6;
+padding: 12px 20px; /* Slightly wider for button feel */
+margin: 10px 0;
+border-radius: 8px;
+border: none; /* Removes default button border */
+cursor: pointer;
+transition: all 0.3s ease; /* Smooth transition for all properties */
+font-size: 16px; /* Ensures readable text */
+text-decoration: none; /* No underlines, even if styled as link */
+color: #333; /* Dark text for contrast */
+}
+
+.lang-option:hover {
+background: #e5e7eb;
+transform: scale(1.05); /* Subtle grow effect for interactivity */
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds depth on hover */
+}
+
+input {
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+border-radius: 8px;
+border: 1px solid #0e0102;
+}
+
+.primary-btn {
+display: inline-block;
+background: #2563eb;
+color: white;
+padding: 10px 20px;
+border-radius: 8px;
+text-decoration: none;
+border: none;
+cursor: pointer;
+margin-top: 10px;
+}
+
+.primary-btn:hover {
+background: #1d4ed8;
+}
+
+.secondary-btn {
+display: inline-block;
+margin-top: 10px;
+color: #2563eb;
+text-decoration: none;
+}
+
+.service-card {
+background: #f9fafb;
+padding: 12px;
+margin: 10px 0;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.service-card:hover {
+background: #e25757;
+}
+
+.fade-in {
+animation: fade 0.5s ease-in-out;
+}
+
+@keyframes fade {
+from {opacity: 0; transform: translateY(10px);}
+to {opacity: 1; transform: translateY(0);}
+}
+
+/* ===== TEXT CONTENT ===== */
+.intro-text {
+  margin: 15px 0 25px;
+  font-size: 15px;
+  color: #475569;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.trust-text {
+  margin: 20px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #16a34a;
+  text-align: center;
+}
+
+/* ===== FEATURES ===== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.feature-item {
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #334155;
+}
+
+.feature-box {
+  background: #f8fafc;
+  padding: 16px;
+  align-items: center;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.feature-box h4 {
+  margin-bottom: 6px;
+  color: #be123c;
+}
+
+.feature-box p {
+  font-size: 13px;
+  color: #475569;
+}
+
+/* ===== BUTTON POLISH ===== */
+.primary-btn {
+  display: inline-block;
+  text-align: center;
+  padding: 14px;
+  margin-top: 10px;
+  border-radius: 12px;
+  background: linear-gradient(to right, #be123c, #1d4ed8);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+/* ===== LANGUAGE CARD BUTTON ===== */
+.lang-card {
+  max-width: 420px;
+  margin: 14px auto;
+  padding: 18px 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 2px solid #e5e7eb;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+/* Hover effect (Base44 style) */
+.lang-card:hover {
+  border-color: #f43f5e;
+  box-shadow: 0 12px 30px rgba(244, 63, 94, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Left country code */
+.lang-left {
+  font-size: 26px;
+  font-weight: 800;
+  color: #111827;
+  min-width: 40px;
+}
+
+/* Middle text */
+.lang-middle {
+  flex: 1;
+}
+
+.lang-middle h3 {
+  font-size: 18px;
+  margin: 0;
+  color: #111827;
+}
+
+.lang-middle p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Right arrow */
+.lang-right {
+  font-size: 28px;
+  color: #f43f5e;
+  font-weight: bold;
+}
+
+/* Active / selected look (optional) */
+.lang-card:active {
+  transform: scale(0.98);
+}
+.steps{
+  width: 500px;
+  display: flex;
+  height: 36px;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.step {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #f1c1cc;
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step.done {
+  background: #c81d4f;
+}
+
+.step.active {
+  background: #c81d4f;
+}
+
+.line {
+  width: 50px;
+  height: 3px;
+  background: #f1c1cc;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.schedule-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  width: 350px;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.day, .time {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #f1f5f9;
+  cursor: pointer;
+}
+
+.selected {
+  background: #c81d4f;
+  color: white;
+}
+
+.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.note {
+  margin-top: 15px;
+  background: #fff7e6;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.office {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #666;
+}
+
+.actions {
+  margin-top: 40px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.back {
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.next {
+  background: linear-gradient(to right, #c81d4f, #3f51d1);
+  color: white;
+  margin-left: 15px;
+}
+

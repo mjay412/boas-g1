@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Schedule</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="gradient-bg">
+
+<img src="brgy.png" alt="Barangay Connect Logo" class="logo fade-in">
+
+<!-- STEP INDICATOR -->
+<div class="steps">
+  <div class="step done">✓</div>
+  <div class="line"></div>
+  <div class="step done">✓</div>
+  <div class="line"></div>
+  <div class="step active">3</div>
+  <div class="line"></div>
+  <div class="step">4</div>
+</div>
+
+<div class="schedule-container">
+
+  <h1 class="page-title">Choose Date & Time</h1>
+  <p class="subtitle">Select your preferred appointment schedule</p>
+
+  <div class="schedule-wrapper">
+
+    <!-- DATE -->
+    <div class="card">
+      <h3>📅 Select Date</h3>
+
+      <div class="calendar">
+        <button class="day">16</button>
+        <button class="day">17</button>
+        <button class="day">18</button>
+        <button class="day">19</button>
+        <button class="day">20</button>
+      </div>
+
+      <!-- REMOVE THIS IF YOU DON'T WANT LIMIT -->
+      <!-- <div class="note">⚠ Saturdays and Sundays are closed</div> -->
+
+    </div>
+
+    <!-- TIME -->
+    <div class="card">
+      <h3>⏰ Select Time</h3>
+
+      <div class="time-grid">
+        <button class="time">8:00 AM</button>
+        <button class="time">9:00 AM</button>
+        <button class="time">10:00 AM</button>
+        <button class="time">11:00 AM</button>
+        <button class="time">1:00 PM</button>
+        <button class="time">2:00 PM</button>
+        <button class="time">3:00 PM</button>
+        <button class="time">4:00 PM</button>
+        <button class="time">5:00 PM</button>
+      </div>
+
+      <!-- REMOVE 6PM if office ends at 5 -->
+      <!-- <button class="time">6:00 PM</button> -->
+
+      <p class="office">Office Hours: 8:00 AM – 5:00 PM</p>
+    </div>
+
+  </div>
+
+  <!-- ACTION BUTTONS (BOTTOM CENTER) -->
+  <div class="actions">
+    <a href="service.html" class="btn back">← Back</a>
+    <a href="receipt.html" class="btn next">Continue →</a>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
